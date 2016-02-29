@@ -27,6 +27,23 @@ More on this later.
 
 ---
 
+#### Table of contents
+
+<!-- MarkdownTOC depth=3 autolink=true bracket=round -->
+
+- [Reviewing guidelines](#reviewing-guidelines)
+  - [General procedure](#general-procedure)
+  - [Reviewing a package addition](#reviewing-a-package-addition)
+  - [Reviewing a repository addition](#reviewing-a-repository-addition)
+  - [Reviewing a package change](#reviewing-a-package-change)
+  - [Reviewing a dependency addition](#reviewing-a-dependency-addition)
+- [Similar package(s) exist(s)](#similar-packages-exists)
+- [Standard replies](#standard-replies)
+
+<!-- /MarkdownTOC -->
+
+---
+
 ## Reviewing guidelines
 
 ### General procedure
