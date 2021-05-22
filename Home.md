@@ -23,7 +23,6 @@ Furthermore, I recommend keeping a list of standard replies handy.
 <!-- MarkdownTOC depth=3 autolink=true bracket=round -->
 
 - [Review guidelines](#review-guidelines)
-  - [General procedure](#general-procedure)
   - [2x2 week timeout](#2x2-week-timeout)
   - [Squash all the things](#squash-all-the-things)
   - [Reviewing a package addition](#reviewing-a-package-addition)
