@@ -29,7 +29,7 @@ Furthermore, I recommend keeping a list of standard replies handy.
   - [Reviewing a package change](#reviewing-a-package-change)
   - [Reviewing a dependency addition](#reviewing-a-dependency-addition)
   - [Reviewing a repository addition](#reviewing-a-repository-addition)
-- [Similar package(s) exist(s)](#similar-packages-exists)
+- [Similar packages](#similar-packages)
 - [Standard replies](#standard-replies)
 
 <!-- /MarkdownTOC -->
@@ -296,7 +296,7 @@ in certain situations.
 
 3. Check if the URLs specified 404.
 
-## Similar package(s) exist(s)
+## Similar packages
 
 We try to keep duplicated packages at a minimum because of several reasons, mainly:
 
