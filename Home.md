@@ -141,9 +141,9 @@ option in the merge button dropdown.
     ([docs](https://packagecontrol.io/docs/messaging))
 
   - Check if `dependencies.json`
-     (and the dependencies specified) is valid
-     and does not include arbitrary dependencies from pypi,
-     for example.
+    (and the dependencies specified) is valid
+    and does not include arbitrary dependencies from pypi,
+    for example.
 
   - The `.no-sublime-package` file should not used
     since it [complicates overriding and modifying packages locally](https://packagecontrol.io/docs/customizing_packages) unless:
@@ -185,7 +185,17 @@ option in the merge button dropdown.
 * Commands in the **main menu**
   need to be in the correct section.
   New top level menus should not be created.
-      
+
+* Keybindings are not recommended:
+  there are not enough keys on the keyboard
+  to support all packages.
+  Also, people can't remember them all anyway.  
+  Recommend not shipping keybindings in the package,
+  instead documenting how users can create them
+  in the README. 
+  And ensure the commands are in the palette,
+  which in most cases is as good as a keybinding.
+
 * Python plugins that use ST's API
   must be in the root folder of the repository.
   Otherwise Sublime Text will not find them.
