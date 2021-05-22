@@ -90,7 +90,7 @@ option in the merge button dropdown.
   on <https://packagecontrol.io/>.
   If there are any,
   refer to the
-  [Similar package(s) exist(s)](#similar-packag-s-exist-s) section.
+  [Similar package(s) exist(s)](#similar-packages) section.
 
 * Confirm that the user who authors the pull request
   has push access to the repo he wants to add.
@@ -171,10 +171,10 @@ option in the merge button dropdown.
 ### Review the source code
 
 * All commands should be discoverable
-  via the command palette,
+  via the **command palette**,
   usually in a Default.sublime-commands file.
 
-* Commands should not be added to the context menu,
+* Commands should not be added to the **context menu**,
   to prevent clutter.
   Unless they clearly enhance usability for all users.
   Context menu entries should be
@@ -182,12 +182,12 @@ option in the merge button dropdown.
   if not applicable to the context,
   not simply disabled (via is_enabled).
 
-* Commands in the main menu
+* Commands in the **main menu**
   need to be in the correct section.
   New top level menus should not be created.
       
 * Python plugins that use ST's API
-  **must** be in the root folder of the repository.
+  must be in the root folder of the repository.
   Otherwise Sublime Text will not find them.
 
 * Packages are delivered in an archive format,
