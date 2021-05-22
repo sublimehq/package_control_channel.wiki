@@ -22,7 +22,7 @@ Furthermore, I recommend keeping a list of standard replies handy.
 
 <!-- MarkdownTOC depth=3 autolink=true bracket=round -->
 
-- [Guidelines](#guidelines)
+- [Review guidelines](#review-guidelines)
   - [General procedure](#general-procedure)
   - [2x2 week timeout](#2x2-week-timeout)
   - [Squash all the things](#squash-all-the-things)
@@ -37,7 +37,7 @@ Furthermore, I recommend keeping a list of standard replies handy.
 
 ---
 
-# Guidelines
+# Review guidelines
 
 The following sections contain various procedures
 and things to look for in new or updated packages.
